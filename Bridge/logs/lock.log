@@ -1,0 +1,14 @@
+python3 src/verify_lock.py
+raw_lock 0 verified
+raw_lock 256 verified
+raw_lock 512 verified
+raw_lock 765 verified
+raw_lock 1021 verified
+raw_lock 125 verified
+raw_lock 378 verified
+raw_lock 634 verified
+raw_lock 890 verified
+raw_lock 1143 verified
+raw_lock 247 verified
+raw_lock 503 verified
+Twelve fixed-dose rows verified.

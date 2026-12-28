@@ -1,0 +1,218 @@
+python3 src/analyze.py
+Rebuilt five design series, held-out subset, paired comparisons and coarse map.
+python3 src/local.py
+Rebuilt fixed-dose crossover estimates and matched controls.
+python3 src/comparators.py
+python3 src/refinement.py
+python3 src/analysis10.py
+primary 3120 inputs, minimum valid count 20000
+stress minimum valid count 20000
+python3 src/substitution.py
+python3 src/fine.py
+python3 src/assess.py
+python3 src/mechanisms.py
+python3 src/probe.py
+python3 src/window.py
+python3 src/accepted.py
+python3 src/frontier.py
+python3 src/challenge.py
+Minimum valid 20000
+Max absolute balance error 8.24605e-05
+python3 src/evidence.py
+python3 src/transfer.py
+New solver calls 1200 extensions 0 max residual 2.951991343672209e-05
+ pitch  m  estimate     lo     hi  valid  draws  relative_pct  pct_lo  pct_hi
+    24  1    2.1108 2.0937 2.1325  20000  20000        5.5414  4.6835  6.6246
+    24  2    2.0797 2.0671 2.0949  20000  20000        3.9842  3.3551  4.7441
+    32  1    2.1286 2.1117 2.1429  20000  20000        6.4302  5.5825  7.1440
+    32  2    2.0862 2.0706 2.1036  20000  20000        4.3080  3.5306  5.1794
+python3 src/signcheck.py
+720 0 2.9321086796871305e-05
+ pitch  m  phi  prediction  dose_A  dose_B  LWR_A  LWR_B  missing_A  missing_B   delta  observed_minus_pred     SE  multiplier  sim_lo  sim_hi
+    24  1 2.00      2.1143 36.7024 34.6835 4.6906 5.2760     0.0702     0.3455  2.0189              -0.0954 0.1168      2.6404  1.7104  2.3274
+    24  1 2.15     -0.4738 34.0342 34.6835 4.7343 5.2760     0.0521     0.3455 -0.6493              -0.1755 0.1019      2.6404 -0.9183 -0.3804
+    24  2 2.00      1.6196 37.0492 35.6109 4.3792 4.7268     0.0508     0.2291  1.4383              -0.1813 0.1359      2.6404  1.0795  1.7972
+    24  2 2.15     -0.9824 34.4640 35.6109 4.4073 4.7268     0.1361     0.2291 -1.1469              -0.1645 0.1050      2.6404 -1.4242 -0.8696
+    32  1 2.00      1.9964 36.2114 34.1472 4.8444 5.4326     0.0000     0.0074  2.0642               0.0678 0.1798      2.5292  1.6094  2.5189
+    32  1 2.15     -0.2784 33.9427 34.1472 4.7574 5.4326     0.0015     0.0074 -0.2045               0.0739 0.1757      2.5292 -0.6489  0.2400
+    32  2 2.00      1.4621 36.5802 34.9003 4.5665 4.7927     0.0000     0.0009  1.6799               0.2178 0.1913      2.5292  1.1961  2.1637
+    32  2 2.15     -0.8797 34.2992 34.9003 4.4574 4.7927     0.0000     0.0009 -0.6011               0.2786 0.1946      2.5292 -1.0933 -0.1088
+python3 src/compatibility.py
+{'min': 0.64, 'max': 0.81, 'size': 18.0} 3.0705484390471147 3.5137452943226912
+python3 src/retained.py
+python3 src/joint.py
+New primary calls 1440 max abs residual 2.9547018044357445e-05
+scenario  pitch  m  ratio  delta     lo     hi  LWR_A  LWR_B  missing_A  missing_B  both
+  narrow     24  1  1.000  0.600  0.353  0.846  5.116  5.285      0.178      0.359     0
+  narrow     24  1  1.075 -0.133 -0.310  0.044  5.104  5.285      0.276      0.359     0
+  narrow     24  2  1.000  0.379  0.088  0.669  4.832  4.869      0.075      0.190     1
+  narrow     24  2  1.075 -0.388 -0.605 -0.171  4.836  4.869      0.173      0.190     1
+    wide     24  1  1.000  0.796  0.549  1.043  4.984  5.316      0.206      0.308     0
+    wide     24  1  1.075 -0.195 -0.434  0.044  5.052  5.316      0.260      0.308     0
+    wide     24  2  1.000  0.575  0.359  0.790  4.735  4.944      0.142      0.203     1
+    wide     24  2  1.075 -0.447 -0.681 -0.214  4.785  4.944      0.075      0.203     1
+  narrow     32  1  1.000  0.540  0.209  0.870  5.472  5.948      0.020      0.031     0
+  narrow     32  1  1.075 -0.216 -0.456  0.023  5.512  5.948      0.000      0.031     0
+  narrow     32  2  1.000  0.302 -0.043  0.648  5.088  5.339      0.008      0.000     0
+  narrow     32  2  1.075 -0.449 -0.713 -0.185  5.156  5.339      0.000      0.000     0
+    wide     32  1  1.000  0.814  0.429  1.199  5.334  5.881      0.003      0.035     0
+    wide     32  1  1.075 -0.173 -0.511  0.166  5.423  5.881      0.017      0.035     0
+    wide     32  2  1.000  0.653  0.257  1.048  4.943  5.280      0.000      0.001     0
+    wide     32  2  1.075 -0.369 -0.750  0.012  5.075  5.280      0.000      0.001     0
+baseline     24  1  1.000  2.019  1.710  2.327  4.691  5.276      0.070      0.345     0
+baseline     24  1  1.075 -0.649 -0.918 -0.380  4.734  5.276      0.052      0.345     0
+baseline     24  2  1.000  1.438  1.079  1.797  4.379  4.727      0.051      0.229     1
+baseline     24  2  1.075 -1.147 -1.424 -0.870  4.407  4.727      0.136      0.229     1
+baseline     32  1  1.000  2.064  1.609  2.519  4.844  5.433      0.000      0.007     0
+baseline     32  1  1.075 -0.204 -0.649  0.240  4.757  5.433      0.001      0.007     0
+baseline     32  2  1.000  1.680  1.196  2.164  4.566  4.793      0.000      0.001     1
+baseline     32  2  1.075 -0.601 -1.093 -0.109  4.457  4.793      0.000      0.001     1
+scenario  pitch  m  ratio   delta   pchip  pchip_shift  loo_min  loo_max
+  narrow     24  1  1.000  0.5996  0.6093       0.0096   0.5544   0.6413
+  narrow     24  1  1.075 -0.1332 -0.1401      -0.0069  -0.1707  -0.0979
+  narrow     24  2  1.000  0.3787  0.3686      -0.0101   0.3207   0.4326
+  narrow     24  2  1.075 -0.3881 -0.4090      -0.0209  -0.4280  -0.3360
+    wide     24  1  1.000  0.7962  0.7567      -0.0395   0.7487   0.8383
+    wide     24  1  1.075 -0.1946 -0.2106      -0.0160  -0.2332  -0.1476
+    wide     24  2  1.000  0.5746  0.5646      -0.0100   0.5352   0.6133
+    wide     24  2  1.075 -0.4472 -0.4215       0.0257  -0.4917  -0.3941
+  narrow     32  1  1.000  0.5396  0.4946      -0.0450   0.4727   0.5926
+  narrow     32  1  1.075 -0.2164 -0.2353      -0.0189  -0.2561  -0.1737
+  narrow     32  2  1.000  0.3021  0.2841      -0.0181   0.2295   0.3523
+  narrow     32  2  1.075 -0.4490 -0.4733      -0.0243  -0.4980  -0.3992
+    wide     32  1  1.000  0.8137  0.8211       0.0074   0.7219   0.8717
+    wide     32  1  1.075 -0.1726 -0.1957      -0.0232  -0.2480  -0.1156
+    wide     32  2  1.000  0.6525  0.6475      -0.0050   0.5505   0.7051
+    wide     32  2  1.075 -0.3692 -0.3903      -0.0211  -0.4573  -0.3118
+baseline     24  1  1.000  2.0189  2.0389       0.0200   1.9637   2.0813
+baseline     24  1  1.075 -0.6493 -0.6185       0.0308  -0.7204  -0.6080
+baseline     24  2  1.000  1.4383  1.4663       0.0280   1.3817   1.5197
+baseline     24  2  1.075 -1.1469 -1.1625      -0.0156  -1.2085  -1.0921
+baseline     32  1  1.000  2.0642  2.0862       0.0220   1.9627   2.1414
+baseline     32  1  1.075 -0.2045 -0.1799       0.0246  -0.3284  -0.1074
+baseline     32  2  1.000  1.6799  1.6835       0.0036   1.5720   1.7578
+baseline     32  2  1.075 -0.6011 -0.5769       0.0242  -0.7142  -0.5094
+python3 src/count_bound.py
+python3 src/width.py
+Width follow-up, 1152 fields. All crossings bracketed. Max residual 2.909015288145272e-05
+python3 src/robust.py
+python3 src/locked.py
+python3 src/plots.py
+python3 -m unittest discover -s tests -v
+test_boundaries (test_accepted.AcceptedArea.test_boundaries) ... ok
+test_distinct_bases (test_accepted.AcceptedArea.test_distinct_bases) ... ok
+test_invalid (test_accepted.AcceptedArea.test_invalid) ... ok
+test_archive (test_analysis.Analysis.test_archive) ... ok
+test_design_caps (test_analysis.Analysis.test_design_caps) ... ok
+test_endpoint_specific (test_analysis.Analysis.test_endpoint_specific) ... ok
+test_intervals (test_analysis.Analysis.test_intervals) ... ok
+test_mechanism (test_analysis.Analysis.test_mechanism) ... ok
+test_new_experiment (test_analysis.Analysis.test_new_experiment) ... ok
+test_no_extrapolation (test_analysis.Analysis.test_no_extrapolation) ... ok
+test_primary (test_analysis.Analysis.test_primary) ... ok
+test_replication (test_analysis.Analysis.test_replication) ... ok
+test_screen (test_analysis.Analysis.test_screen) ... ok
+test_timestep (test_analysis.Analysis.test_timestep) ... ok
+test_crossings (test_challenge.Challenge.test_crossings) ... ok
+test_decision_mass (test_challenge.Challenge.test_decision_mass) ... ok
+test_jobs (test_challenge.Challenge.test_jobs) ... ok
+test_material_ceiling (test_challenge.Challenge.test_material_ceiling) ... ok
+test_rate_interaction (test_challenge.Challenge.test_rate_interaction) ... ok
+test_simultaneous (test_challenge.Challenge.test_simultaneous) ... ok
+test_threshold (test_challenge.Challenge.test_threshold) ... ok
+test_time (test_challenge.Challenge.test_time) ... ok
+test_atomic_snapshot (test_challenge.Inventory.test_atomic_snapshot) ... ok
+test_factorisation (test_challenge.Inventory.test_factorisation) ... ok
+test_inverse (test_challenge.Inventory.test_inverse) ... ok
+test_linear_program (test_challenge.Inventory.test_linear_program) ... ok
+test_manuscript_signs (test_challenge.Inventory.test_manuscript_signs) ... ok
+test_ordered (test_challenge.Inventory.test_ordered) ... ok
+test_transmission_scales (test_challenge.Inventory.test_transmission_scales) ... ok
+test_deletions (test_incumbents.Incumbents.test_deletions) ... ok
+test_joint (test_incumbents.Incumbents.test_joint) ... ok
+test_base (test_joint.JointChecks.test_base) ... ok
+test_compatibility (test_joint.JointChecks.test_compatibility) ... ok
+test_components (test_joint.JointChecks.test_components) ... ok
+test_control (test_joint.JointChecks.test_control) ... ok
+test_endpoints (test_joint.JointChecks.test_endpoints) ... ok
+test_geometry (test_joint.JointChecks.test_geometry) ... ok
+test_influence (test_joint.JointChecks.test_influence) ... ok
+test_joint (test_joint.JointChecks.test_joint) ... ok
+test_kernel (test_joint.JointChecks.test_kernel) ... ok
+test_profile_inputs (test_joint.JointChecks.test_profile_inputs) ... ok
+test_refinement (test_joint.JointChecks.test_refinement) ... ok
+test_bands (test_locked.TestLocked.test_bands) ... ok
+test_categories (test_locked.TestLocked.test_categories) ... ok
+test_critical_values (test_locked.TestLocked.test_critical_values) ... ok
+test_direct_inputs (test_locked.TestLocked.test_direct_inputs) ... ok
+test_extremes (test_locked.TestLocked.test_extremes) ... ok
+test_incidence (test_locked.TestLocked.test_incidence) ... ok
+test_monotonicity (test_locked.TestLocked.test_monotonicity) ... ok
+test_optical_fixed_recipe (test_locked.TestLocked.test_optical_fixed_recipe) ... ok
+test_optical_nominal (test_locked.TestLocked.test_optical_nominal) ... ok
+test_pair_consistency (test_locked.TestLocked.test_pair_consistency) ... ok
+test_placement_contrast (test_locked.TestLocked.test_placement_contrast) ... ok
+test_iodine_boundary (test_physical.MaterialBoundary.test_iodine_boundary) ... ok
+test_iodine_mesh (test_physical.MaterialBoundary.test_iodine_mesh) ... ok
+test_curvature (test_physical.PhysicalScale.test_curvature) ... ok
+test_expansion (test_physical.PhysicalScale.test_expansion) ... ok
+test_inputs (test_physical.PhysicalScale.test_inputs) ... ok
+test_long_line_match (test_physical.PhysicalScale.test_long_line_match) ... ok
+test_mesh_link (test_physical.PhysicalScale.test_mesh_link) ... ok
+test_mixture (test_physical.PhysicalScale.test_mixture) ... ok
+test_rate_reference (test_physical.PhysicalScale.test_rate_reference) ... ok
+test_scale (test_physical.PhysicalScale.test_scale) ... ok
+test_short_field_inverse (test_physical.PhysicalScale.test_short_field_inverse) ... ok
+test_time_integral (test_physical.PhysicalScale.test_time_integral) ... ok
+test_trap_invariant (test_physical.PhysicalScale.test_trap_invariant) ... ok
+test_bound (test_transfer.TestTransfer.test_bound) ... ok
+test_crossing (test_transfer.TestTransfer.test_crossing) ... ok
+test_density (test_transfer.TestTransfer.test_density) ... ok
+test_manifest (test_transfer.TestTransfer.test_manifest) ... ok
+test_new_contrasts (test_transfer.TestTransfer.test_new_contrasts) ... ok
+test_optics (test_transfer.TestTransfer.test_optics) ... ok
+test_photon (test_transfer.TestTransfer.test_photon) ... ok
+test_reference (test_transfer.TestTransfer.test_reference) ... ok
+test_separate_seeds (test_transfer.TestTransfer.test_separate_seeds) ... ok
+test_sweep (test_transfer.TestTransfer.test_sweep) ... ok
+test_contact (test_v10.TwoSided.test_contact) ... ok
+test_contrasts (test_v10.TwoSided.test_contrasts) ... ok
+test_decision_rules (test_v10.TwoSided.test_decision_rules) ... ok
+test_forward_doses (test_v10.TwoSided.test_forward_doses) ... ok
+test_inverse_from_means (test_v10.TwoSided.test_inverse_from_means) ... ok
+test_mass_and_number_controls (test_v10.TwoSided.test_mass_and_number_controls) ... ok
+test_saved_rows (test_v10.TwoSided.test_saved_rows) ... ok
+test_saving_denominators (test_v10.TwoSided.test_saving_denominators) ... ok
+test_stress_grid (test_v10.TwoSided.test_stress_grid) ... ok
+test_uniform_mechanism (test_v10.TwoSided.test_uniform_mechanism) ... ok
+test_bands (test_width.Followup.test_bands) ... ok
+test_center (test_width.Followup.test_center) ... ok
+test_count (test_width.Followup.test_count) ... ok
+test_count_floor (test_width.Followup.test_count_floor) ... ok
+test_disconnected (test_width.Followup.test_disconnected) ... ok
+test_frontier (test_width.Followup.test_frontier) ... ok
+test_frozen (test_width.Followup.test_frozen) ... ok
+test_inputs (test_width.Followup.test_inputs) ... ok
+test_no_extrapolation (test_width.Followup.test_no_extrapolation) ... ok
+test_pair (test_width.Followup.test_pair) ... ok
+test_previous_doses (test_width.Followup.test_previous_doses) ... ok
+test_salt_aggregation (test_width.Followup.test_salt_aggregation) ... ok
+test_cases (test_window.WindowTests.test_cases) ... ok
+test_design (test_window.WindowTests.test_design) ... ok
+test_empty_template_and_workflow (test_window.WindowTests.test_empty_template_and_workflow) ... ok
+test_exact_counterexample (test_window.WindowTests.test_exact_counterexample) ... ok
+test_exposure_balance (test_window.WindowTests.test_exposure_balance) ... ok
+test_future_inputs (test_window.WindowTests.test_future_inputs) ... ok
+test_ladders (test_window.WindowTests.test_ladders) ... ok
+test_loading_sign (test_window.WindowTests.test_loading_sign) ... ok
+test_pairs (test_window.WindowTests.test_pairs) ... ok
+test_perturbation_sign (test_window.WindowTests.test_perturbation_sign) ... ok
+test_primary_connection (test_window.WindowTests.test_primary_connection) ... ok
+test_probe_channels (test_window.WindowTests.test_probe_channels) ... ok
+test_selection (test_window.WindowTests.test_selection) ... ok
+test_uniform_link (test_window.WindowTests.test_uniform_link) ... ok
+
+----------------------------------------------------------------------
+Ran 112 tests in 1.072s
+
+OK
